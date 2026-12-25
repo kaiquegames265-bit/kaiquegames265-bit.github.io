@@ -1,174 +1,103 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>RED SANS - Plotagens</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+/* ==========================================
+   RESET & ESTRUTURA GERAL
+   ========================================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
 
-    <!-- Container dos Cards de Plotagem -->
-    <main class="main-container">
+html, body {
+  width: 100%;
+  min-height: 100vh;
+}
 
-        <!-- Card Plotagem 1 (Corpo / FR 1) -->
-        <div class="card">
-            <h2>PLOTAGEM<br>REDSANS FR 1</h2>
-            <button class="btn-copiar" onclick="copiarCodigo(this)">Copiar</button>
-            <textarea style="display:none;">
-<
-    000200000000006400640000FFFFFFFF0001
->
-FFFFFED203A3003900390001FF0000FF0005
-<
-    003A00000000006400640000FFFFFFFF0001
->
-FFFFFF9703D400340064000BFF0000FF0005
-<
-    000200000000006400640000FFFFFFFF0001
->
-FFFF005F03A40037006B000BFF0000FF0005
-<
-    000200000000006400640000FFFFFFFF0001
->
-FFFF0145037A0034006B000BFF0000FF0005
-<
-    000200000000006400640000FFFFFFFF0001
->
-FFFF02DC03110034006B000BFF0000FF0005
-<
-    000200000000006400640000FFFFFFFF0001
->
-FFFFFFFC0351029B00B6FFEF000000FF0005
-<
-    003E00000000006400640000FFFFFFFF0001
->
-FFFF01B40317014A00AAFFF7FFFFFFFF0005
-<
-    001100000000006400640000FFFFFFFF0001
->
-FFFF0117060C00930093FFEE000000FF0005
-<
-    0FA500000000006400640000FFFFFFFF0001
->
-FFFFFF1F0377029B00B6FFEFFFFFFFFF0005
-<
-    003E00000000006400640000FFFFFFFF0001
->
-FFFFFF1F0373029B00B6FFEFFFFFFFFF0005
-<
-    003E00000000006400640000FFFFFFFF0001
->
-FFFFFD7EFFB7035B01BE0000FF0000FF0001
-<
-    003E00000000006400640000FFFFFFFF0001
->
-FFFFFD7E002E035B01BE0000FF0000FF0001
-<
-    003E00000000006400640000FFFFFFFF0001
->
-FFFFFE7E00C7003700370033FF0000FF0001
-<
-    13A000000000006400640000FFFFFFFF0001
->
-FFFFFEA0FF0D003700370096FF0000FF0001
-<
-    139F00000000006400640000FFFFFFFF0001
->
-FFFF02B7008D00290029FFA6FF0000FF0001
-<
-    040400000000006400640000FFFFFFFF0001
->
-FFFF02B8006500290029FFA6FF0000FF0001
-<
-    03F700000000006400640000FFFFFFFF0001
->
-FFFF02B8003E00270027FFA6FF0000FF0001
-<
-    03F600000000006400640000FFFFFFFF0001
->
-FFFF02B6FFFD00280028FFA6FF0000FF0001
-<
-    040500000000006400640000FFFFFFFF0001
->
-FFFF02B8FF8E00280028FFA6FF0000FF0001
-<
-    040500000000006400640000FFFFFFFF0001
->
-FFFF02B7FFDA00200028FFA6FF0000FF0001
-<
-    040700000000006400640000FFFFFFFF0001
->
-FFFF02B7FFB3002C002CFFA6FF0000FF0001
-<
-    040000000000006400640000FFFFFFFF0001
->
-            </textarea>
-        </div>
+body {
+  /* Mantém a imagem cobrindo 100% do fundo sem faixa preta */
+  background-image: url('RED_20260721_141026_0000.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
 
-        <!-- Card Plotagem 2 (Vidro / FR 2) -->
-        <div class="card">
-            <h2>PLOTAGEM<br>REDSANS FR 2</h2>
-            <button class="btn-copiar" onclick="copiarCodigo(this)">Copiar</button>
-            <textarea style="display:none;">
-<
-000200000000006400640000FFFFFFFF0001
->
-FFFFFE31FF1E00640064005AFF0000FF0001
-<
-040400000000006400640000FFFFFFFF0001
->
-FFFFFE33FF7A00640064005AFF0000FF0001
-<
-03F700000000006400640000FFFFFFFF0001
->
-FFFFFE33FFD700640064005AFF0000FF0001
-<
-03F600000000006400640000FFFFFFFF0001
->
-FFFFFE33005A00640064005AFF0000FF0001
-<
-040500000000006400640000FFFFFFFF0001
->
-FFFFFE39018200640064005AFF0000FF0001
-<
-040500000000006400640000FFFFFFFF0001
->
-FFFFFE3600C800640064005AFF0000FF0001
-<
-040700000000006400640000FFFFFFFF0001
->
-FFFFFE36012700640064005AFF0000FF0001
-<
-040000000000006400640000FFFFFFFF0001
->
-FFFFFC76025B0107006400B3FF0000FF0005
-            </textarea>
-        </div>
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
 
-    </main>
+/* ==========================================
+   CONTAINER DOS CARDS (DESLOCADO PARA BAIXO)
+   ========================================== */
+.main-container {
+  width: 100%;
+  max-width: 420px;
+  /* Espaçamento do topo para descer as caixas abaixo da logo */
+  margin-top: 220px !important; 
+  padding-left: 15px;
+  padding-right: 15px;
+  padding-bottom: 100px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
 
-    <!-- Botão transparente fixo na parte inferior da tela para o YouTube -->
-    <a href="https://www.youtube.com/@RedSans00215" target="_blank" class="link-inscreva-se" title="Inscreva-se no canal RED SANS"></a>
+/* ==========================================
+   CAIXAS DOS CARDS
+   ========================================== */
+.card {
+  background-color: rgba(18, 18, 18, 0.92); /* Fundo escuro do card */
+  border: 2px solid #ff0000;                /* Borda vermelha chamativa */
+  border-radius: 20px;                      /* Bordas arredondadas */
+  padding: 30px 20px 20px 20px;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(255, 0, 0, 0.3);
+}
 
-    <script>
-        function copiarCodigo(botao) {
-            var textarea = botao.nextElementSibling;
-            var texto = textarea.value.trim();
+.card h2 {
+  color: #ffffff;
+  font-size: 1.3rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  margin-bottom: 25px;
+  line-height: 1.3;
+  letter-spacing: 1px;
+}
 
-            navigator.clipboard.writeText(texto).then(function() {
-                var textoOriginal = botao.innerText;
-                botao.innerText = "Copiado! ✔️";
-                
-                setTimeout(function() {
-                    botao.innerText = textoOriginal;
-                }, 2000);
-            }).catch(function(err) {
-                alert('Erro ao copiar o código.');
-            });
-        }
-    </script>
+/* ==========================================
+   BOTÃO DE COPIAR (DENTRO DOS CARDS)
+   ========================================== */
+.btn-copiar {
+  background-color: #ff0000;
+  color: #ffffff;
+  border: none;
+  border-radius: 14px;
+  padding: 14px 0;
+  width: 100%;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.1s ease, background-color 0.2s ease;
+  box-shadow: 0 4px 12px rgba(255, 0, 0, 0.4);
+}
 
-</body>
-</html>
-p
+.btn-copiar:active {
+  transform: scale(0.97);
+  background-color: #d60000;
+}
+
+/* ==========================================
+   BOTÃO INVISÍVEL NO RODAPÉ
+   ========================================== */
+.link-inscreva-se {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 70px;
+  background: transparent;
+  display: block;
+  z-index: 9999;
+  text-decoration: none;
+  outline: none;
+}
