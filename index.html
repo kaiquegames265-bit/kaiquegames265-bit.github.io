@@ -1,17 +1,121 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-PT">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>RED SANS - Plotagens</title>
-    <link rel="stylesheet" href="style.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        html, body {
+            width: 100%;
+            min-height: 100vh;
+        }
+
+        body {
+            background-color: #09090b;
+            background-image: url('RED_20260721_141026_0000.png');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .main-container {
+            width: 100%;
+            max-width: 420px;
+            margin-top: 120px;
+            padding: 0 15px 100px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .card {
+            background-color: rgba(18, 18, 18, 0.94);
+            border: 2px solid #ff0000;
+            border-radius: 20px;
+            padding: 24px 18px 20px;
+            text-align: center;
+            box-shadow: 0 0 15px rgba(255, 0, 0, 0.3);
+        }
+
+        .card h2 {
+            color: #ffffff;
+            font-size: 1.25rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            margin-bottom: 16px;
+            line-height: 1.3;
+            letter-spacing: 1px;
+        }
+
+        .card-img {
+            width: 100%;
+            max-height: 260px;
+            object-fit: cover;
+            border-radius: 14px;
+            margin-bottom: 16px;
+            display: block;
+            border: 1px solid rgba(255, 0, 0, 0.45);
+        }
+
+        .codigo-titulo {
+            color: #ffffff;
+            font-size: 0.9rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            margin-top: 14px;
+            margin-bottom: 8px;
+            letter-spacing: 0.5px;
+        }
+
+        .btn-copiar {
+            background-color: #ff0000;
+            color: #ffffff;
+            border: none;
+            border-radius: 14px;
+            padding: 13px 0;
+            width: 100%;
+            font-size: 1.05rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: transform 0.1s ease, background-color 0.2s ease;
+            box-shadow: 0 4px 12px rgba(255, 0, 0, 0.4);
+        }
+
+        .btn-copiar:active {
+            transform: scale(0.97);
+            background-color: #d60000;
+        }
+
+        .link-inscreva-se {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 70px;
+            background: transparent;
+            display: block;
+            z-index: 9999;
+            text-decoration: none;
+            outline: none;
+        }
+    </style>
 </head>
 <body>
 
-    <!-- Container dos Cards de Plotagem -->
     <main class="main-container">
 
-        <!-- Card Plotagem 1 (Corpo / FR 1) -->
+        <!-- Card Plotagem 1 -->
         <div class="card">
             <h2>PLOTAGEM<br>REDSANS FR 1</h2>
             <button class="btn-copiar" onclick="copiarCodigo(this)">Copiar</button>
@@ -106,7 +210,7 @@ FFFF02B7FFB3002C002CFFA6FF0000FF0001
             </textarea>
         </div>
 
-        <!-- Card Plotagem 2 (Vidro / FR 2) -->
+        <!-- Card Plotagem 2 -->
         <div class="card">
             <h2>PLOTAGEM<br>REDSANS FR 2</h2>
             <button class="btn-copiar" onclick="copiarCodigo(this)">Copiar</button>
@@ -146,7 +250,7 @@ FFFFFC76025B0107006400B3FF0000FF0005
             </textarea>
         </div>
 
-        <!-- Card Plotagem 3 (Imagem + 2 Códigos) -->
+        <!-- Card Plotagem 3 -->
         <div class="card">
             <h2>PLOTAGEM<br>REDSANS FR 3</h2>
             <img src="Screenshot_2026-12-25-14-03-52-07_1f92d361f43517d18129774926dca57e.jpg" alt="Plotagem 3 - RED SANS" class="card-img">
@@ -527,71 +631,4 @@ FFFF0000000000640064FFA62A2A2AFF0009
         0002016EFDCD001E0014FFA6FFFFFFFF0005
         0005016EFDA300040014FEF2FFFFFFFF0005
         0002010DFD3300140044FFFD000000FF0005
-        0FA50197FE0B0003000A0000000000A10005
-        0FA50146FDF600030012FF4C000000C00005
-        0FA50142FE1C00030013FE8AFFFFFFFF0005
-        000200B2000001790064FFA6000000FF0601
-        00020073FE0B00540064FFC5000000FF0605
-        00030105FE1B00220022FFA6000000FF0605
-        0002008B000001520064FFA6FFFFFFFF0001
-        0002003BFE45006F0064FFCCFFFFFFFF0005
-        000300D9FE4B00260026FFA6FFFFFFFF0005
-        0FA5010E0000000D00640000000000FF0001
-        000200E10000005D003FFFA6000000FF0001
-        0FA501BC00000004006DFF4C000000BA0001
-        0FA500C2035D00030031FF4F000000FF0005
-        0FA500CE027900050005FEF5FFFFFFFF0005
-        0FA50184FF170005000FFEF2000000820005
-        0FA5017C0000000C00740000000000620001
-    >
-    FFFFFD3801F4000A000A0000FFFFFFFF000B
-    <
-        003EFF9B02CF01340346FFF0FFFFFFFF0001
-        003EFED4029601340346FFF0FFFFFFFF0001
-        0002FFD0013300F900F9FFF6FFFFFFFF0001
-        003E014100B801340346FFA6FFFFFFFF0001
-        000300FC0227006400640000FFFFFFFF0001
-        0FA5011001880034006E004D000000A10601
-    >
-    FFFFFF9EFDDA00160012005AFFFFFFFF000B
-    <
-        0003FD4BFEE6003A003A005AFFFFFFFF0001
-        003EFD41FFBF00B302770054FFFFFFFF0001
-        0003FD640088002E002E005AFFFFFFFF0001
-        0003FEAD00B200260026005AFFFFFFFF0001
-        0002FDF5FFD000B5008A0057FFFFFFFF0001
-        003EFE1200B80080016E0006FFFFFFFF0001
-        003EFE9AFFF200A40207FF9EFFFFFFFF0001
-        003EFEB1FF1A01180277FF4FFFFFFFFF0001
-        0002FE8C005900BC00BC0055606060FF0601
-        0002FE0DFF8B002D0062005B606060FF0001
-        0FA5FF0AFF290010000E00130000009F0601
-        0FA5FE63FF130010000E00130000009F0601
-        0FA5FDB5FF070010000E00130000009F0601
-        003EFDE2FF5100AA009300BAFFFFFFFF0001
-        003EFEB1FEDC01180277FF4FFFFFFFFF0001
-        0FA5FE12004F00290048FFA9000000640601
-        0FA5FD9400120029004800000000004A0601
-        00020043FF5400640064007AFFFFFF000701
-        0002FF86FFE500640064007AFFFFFF000701
-        0002FFD4FF64003900390041FFFFFF000701
-        0002FF46FF7F002000200041FFFFFF000701
-        0002FFE5FFAE0064006400B4FFFFFF000701
-    >
->
-FFFF0000000000640064005AFFFFFFFF0209
-<
-    FFFF000002A4001D001D0000FFFFFFFF0009
-    <
-        0002000000000AA10AA10000000000FF0001
-        0FA5013D003F0009001BFF9FFFFFFF520003
-        0FA5019CFFFF0009001BFF4E000000FF0003
-        003E00B400360064014C0074000000FF0003
-        003D01B9003A00640064006E000000FF0003
-        0FA50098FF4F000500350002FFFFFF520003
-        0FA500700020000F000DFFA5000000FF0003
-        0FA5FD6B03150027001800B4FFFFFF1B0003
-        0030FE91032400640064005A000000FF0003
-        0FA5FD69035900030021FFB13C3C3CFF0003
-        0FA5FD60037500030021FEFC3C3C3CFF0003
-        0FA50000037900050062FFA63C3C3C
+        0FA50197FE0B0003
